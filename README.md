@@ -25,7 +25,6 @@ The dataset was split into training and testing sets to evaluate model performan
 ## Models Used
 - Linear Regression  
 - Ridge Regression  
-- Lasso Regression  
 - Random Forest Regressor  
 - Gradient Boosting Regressor  
 - XGBoost Regressor  
